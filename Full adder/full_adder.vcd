@@ -1,0 +1,90 @@
+$date
+	Sun Dec 13 12:18:02 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_full_adder $end
+$var wire 1 ! Sum $end
+$var wire 1 " Cout $end
+$var reg 1 # A $end
+$var reg 1 $ B $end
+$var reg 1 % Cin $end
+$var integer 32 & fail_count [31:0] $end
+$var integer 32 ' pass_count [31:0] $end
+$scope module uut $end
+$var wire 1 # A $end
+$var wire 1 $ B $end
+$var wire 1 % Cin $end
+$var wire 1 " Cout $end
+$var wire 1 ! Sum $end
+$upscope $end
+$scope task check_result $end
+$var reg 1 ( expected_carry $end
+$var reg 1 ) expected_sum $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+x)
+x(
+b0 '
+b0 &
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1!
+1%
+b1 '
+0(
+0)
+#20000
+0%
+1$
+b10 '
+1)
+#30000
+1"
+0!
+1%
+b11 '
+#40000
+0"
+1!
+0%
+0$
+1#
+b100 '
+1(
+0)
+#50000
+1"
+0!
+1%
+b101 '
+0(
+1)
+#60000
+0%
+1$
+b110 '
+1(
+0)
+#70000
+1!
+1%
+b111 '
+#80000
+b1000 '
+1)
